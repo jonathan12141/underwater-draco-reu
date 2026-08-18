@@ -1,0 +1,10 @@
+distance_bin_start,distance_bin_end,mean_distance,attempts,matched_deliveries,empirical_matched_delivery_rate,recommended_exploratory_probability,wilson_low_95,wilson_high_95,evidence_strength,usage_note
+0.0,25.0,9.055385138137417,2,0,0.0,0.16666666666666666,0.0,0.6576280471103807,very_sparse,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+50.0,75.0,61.51995326695698,53,7,0.1320754716981132,0.1388888888888889,0.06547770200689572,0.2484050880623493,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+100.0,125.0,122.01895135815391,62,1,0.016129032258064516,0.023809523809523808,0.0028527936922403963,0.08586923007388922,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+125.0,150.0,133.36072902626628,39,0,0.0,0.0125,0.0,0.08966985360023902,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+150.0,175.0,165.29289317318015,55,0,0.0,0.008928571428571428,0.0,0.06528714378942788,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+175.0,200.0,189.50736215425968,96,13,0.13541666666666666,0.13917525773195877,0.08087629796762788,0.21801314290671706,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+200.0,225.0,223.41775463807193,64,7,0.109375,0.11538461538461539,0.054000447526830544,0.20898863291938535,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+225.0,250.0,242.20142555046806,114,0,0.0,0.004347826086956522,0.0,0.03259969314741144,stronger,Exploratory BYU-informed simulation parameter; not a final physical channel model.
+250.0,275.0,257.39351556766144,13,0,0.0,0.03571428571428571,0.0,0.22810184305529166,limited,Exploratory BYU-informed simulation parameter; not a final physical channel model.
